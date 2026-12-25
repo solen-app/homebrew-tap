@@ -1,6 +1,6 @@
 cask "solen" do
-  version "0.7.11"
-  sha256 "35c00e372e66ce9a80c7b99c44f18ed98bc5e89705ba48ce6d10a223ff2f00b2"
+  version "0.7.12"
+  sha256 "891da71e763fc98751e936d8b9a0c1724095f6da0105cf7a0453db77741ee357"
 
   url "https://github.com/solen-app/solen/releases/download/v#{version}/Solen_#{version}_aarch64.dmg"
   name "Solen"
